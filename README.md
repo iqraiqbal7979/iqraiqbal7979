@@ -134,31 +134,44 @@ A full CLI application simulating GitHub — manage repos, files, commits, and u
 
 ---
 
-### 📊 GitHub Stats
+### 🌟 Soft Skills
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=iqraiqbal7979&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqraiqbal7979&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7"/>
+![Analytical Problem Solving](https://img.shields.io/badge/🧩_Analytical_Problem_Solving-Structured_Thinking_%26_Complex_Challenges-a855f7?style=for-the-badge)
+
+![Agile Adaptability](https://img.shields.io/badge/⚡_Agile_Adaptability-Quick_Learner_%26_Fast--Paced_AI_Environments-6366f1?style=for-the-badge)
+
+![Time Management](https://img.shields.io/badge/⏱️_Time_Management-Prioritizing_Tasks_%26_Meeting_Deadlines-0ea5e9?style=for-the-badge)
+
+![Technical Communication](https://img.shields.io/badge/🗣️_Technical_Communication-Explaining_AI_%26_Team_Collaboration-ec4899?style=for-the-badge)
 
 </div>
 
+---
+
+### 🌐 Spoken Languages
+
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iqraiqbal7979&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" alt="streak stats"/>
+![English](https://img.shields.io/badge/🇬🇧_English-Professional_Proficiency-0A66C2?style=for-the-badge)
+&nbsp;&nbsp;
+![Urdu](https://img.shields.io/badge/🇵🇰_Urdu-Native_Proficiency-01411C?style=for-the-badge)
 
 </div>
 
 ---
 
-### 🐍 Contribution Snake
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/iqraiqbal7979/iqraiqbal7979/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-</div>
 
----
+![](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:a855f7,100:ec4899&height=140&section=footer&text=Let's+Build+Something+Amazing!&fontSize=26&fontColor=ffffff&fontAlignY=65&animation=twinkling)
 
-<div align="center">
-  <i>✨ "Building AI that doesn't just predict — it understands." ✨</i>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqraiqbal16/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iqraiqbal7982@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqraiqbal7979)
+
+<br/>
+
+*✨ "Building AI that doesn't just predict — it understands." ✨*
+
 </div>
